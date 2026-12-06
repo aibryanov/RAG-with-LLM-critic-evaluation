@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "critic-rag-evaluation"
+version = "0.1.0"
+description = "Controlled comparison of verdict-only and explanatory LLM feedback in RAG"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+critic-rag-demo = "critic_rag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

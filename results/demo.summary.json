@@ -1,0 +1,63 @@
+{
+  "attempted": 4,
+  "successful": 4,
+  "errors": 0,
+  "variants": {
+    "A": {
+      "n": 4,
+      "mean_em": 0.5,
+      "mean_f1": 0.625,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 0
+    },
+    "B": {
+      "n": 4,
+      "mean_em": 0.5,
+      "mean_f1": 0.5,
+      "incorrect_to_correct": 1,
+      "correct_to_incorrect": 1
+    },
+    "C": {
+      "n": 4,
+      "mean_em": 0.75,
+      "mean_f1": 0.75,
+      "incorrect_to_correct": 2,
+      "correct_to_incorrect": 1
+    }
+  },
+  "mean_f1_C_minus_B": 0.25,
+  "metric_scale": "0..1",
+  "aggregation": "complete A/B/C pairs only; any error makes the run unsuccessful",
+  "demonstration": true,
+  "prompt_version": "v1",
+  "generator": "DemoGenerator",
+  "judge": "DemoJudge",
+  "generation_settings": {
+    "temperature": 0.0,
+    "max_tokens": 256,
+    "seed": 42
+  },
+  "judge_settings": {
+    "temperature": 0.0,
+    "max_tokens": 256,
+    "seed": 42
+  },
+  "data": "data/demo.jsonl",
+  "data_sha256": "49c60cf989a70c904f1704f3f55e2e29fa4021e055f37650acc425a82fe22559",
+  "split": {
+    "seed": 42,
+    "tuning_ids": [],
+    "evaluation_ids": [
+      "demo-false-alarm",
+      "demo-explanation",
+      "demo-repair",
+      "demo-correct"
+    ],
+    "eligible_evaluation_total": 4,
+    "excluded_missing_support_ids": []
+  },
+  "files": {
+    "results": "results/demo.jsonl",
+    "judges": "results/demo.judges.jsonl"
+  }
+}

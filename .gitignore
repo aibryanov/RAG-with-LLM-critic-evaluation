@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+# Keep the offline demonstration; ignore subsequent experiment outputs.
+results/*
+!results/demo.jsonl
+!results/demo.judges.jsonl
+!results/demo.summary.json
